@@ -1,7 +1,1 @@
-format: "planetbintang-kata-ieje/1"
-kata: "qari"
-huruf_pertama: "q"
-huruf_kedua: "a"
-bahasa: "Indonesia"
-sumber_rujukan: "KBBI Daring — verifikasi diperlukan"
-status_definisi: "menunggu-impor-data-kbbi-resmi"
+{"kata":"qari","bahasa":"id","sumber":"KBBI v6.1.0 wordlist"}
